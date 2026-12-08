@@ -74,11 +74,15 @@ Windows（MinGW）下生成的可执行文件为 `music_player.exe`。
 
 ## Git 提交代码指令
 
+本项目的 GitHub 仓库：https://github.com/jace44-end/c-music-player
+
+首次提交并推送：
+
 ```bash
 git init
-git add music_player.c README.md
+git add music_player.c README.md .gitignore
 git commit -m "feat: 完成C版本音乐播放器（链表/队列/栈+菜单系统）"
-git remote add origin <你的仓库地址>
+git remote add origin https://github.com/jace44-end/c-music-player.git
 git push -u origin main
 ```
 
